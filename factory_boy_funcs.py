@@ -65,17 +65,6 @@ FACTORY_BOY_FUNCS = {
     "مصنع_بويلدير_ستيب_بويلدير": "factory.builder.StepBuilder",
     "مصنع_بويلدير_ستيب_بويلدير_بويلد": "factory.builder.StepBuilder.build",
     "مصنع_بويلدير_ستيب_بويلدير_ريكورس": "factory.builder.StepBuilder.recurse",
-    "مصنع_دجانجو_باسورد": "factory.django.Password",
-    "مصنع_دجانجو_جلب_موديل": "factory.django.get_model",
-    "مصنع_دجانجو_دجانجو_خيارات": "factory.django.DjangoOptions",
-    "مصنع_دجانجو_دجانجو_خيارات_جلب_موديل_كلاس": "factory.django.DjangoOptions.get_model_class",
-    "مصنع_دجانجو_دجانجو_موديل_فاكتوري": "factory.django.DjangoModelFactory",
-    "مصنع_دجانجو_ملف_فيلد": "factory.django.FileField",
-    "مصنع_دجانجو_ملف_فيلد_يفالوات": "factory.django.FileField.evaluate",
-    "مصنع_دجانجو_موت_سيجنالس": "factory.django.mute_signals",
-    "مصنع_دجانجو_موت_سيجنالس_انسخ": "factory.django.mute_signals.copy",
-    "مصنع_دجانجو_موت_سيجنالس_وراب_ميثود": "factory.django.mute_signals.wrap_method",
-    "مصنع_دجانجو_يماج_فيلد": "factory.django.ImageField",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون": "factory.declarations.BaseDeclaration",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_ونرول_كونتيكست": "factory.declarations.BaseDeclaration.unroll_context",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_يفالوات": "factory.declarations.BaseDeclaration.evaluate",
@@ -205,9 +194,6 @@ FACTORY_BOY_CONSTS = {
     "مصنع_إنشاء_ستراتيجي": "factory.CREATE_STRATEGY",
     "مصنع_التشيمي_سيسيون_بيرسيستينك_FLUSH": "factory.alchemy.SESSION_PERSISTENCE_FLUSH",
     "مصنع_التشيمي_سيسيون_بيرسيستينك_كوميت": "factory.alchemy.SESSION_PERSISTENCE_COMMIT",
-    "مصنع_دجانجو_افتراضي_DB_ALIAS": "factory.django.DEFAULT_DB_ALIAS",
-    "مصنع_دجانجو_ملف_فيلد_افتراضي_فيلينام": "factory.django.FileField.DEFAULT_FILENAME",
-    "مصنع_دجانجو_يماج_فيلد_افتراضي_فيلينام": "factory.django.ImageField.DEFAULT_FILENAME",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_فاكتوري_بويلدير_PHASE": "factory.declarations.BaseDeclaration.FACTORY_BUILDER_PHASE",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_كابتور_وفيريديس": "factory.declarations.BaseDeclaration.CAPTURE_OVERRIDES",
     "مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_ونرول_كونتيكست_قبل_يفالواتيون": "factory.declarations.BaseDeclaration.UNROLL_CONTEXT_BEFORE_EVALUATION",
@@ -228,7 +214,7 @@ FACTORY_BOY_CONSTS = {
     "مصنع_ينومس_سبليتير": "factory.enums.SPLITTER",
 }
 
-IMPORT_MODULES = ['factory', 'factory.alchemy', 'factory.base', 'factory.builder', 'factory.declarations', 'factory.django', 'factory.enums', 'factory.errors', 'factory.faker', 'factory.fuzzy', 'factory.helpers', 'factory.mogo', 'factory.mongoengine', 'factory.random', 'factory.utils']
+IMPORT_MODULES = ['factory', 'factory.alchemy', 'factory.base', 'factory.builder', 'factory.declarations', 'factory.enums', 'factory.errors', 'factory.faker', 'factory.fuzzy', 'factory.helpers', 'factory.mogo', 'factory.mongoengine', 'factory.random', 'factory.utils']
 IMPORT_CHECK = r"(?<![\w.])(?:factory)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 

@@ -24,7 +24,7 @@ pip install factory_boy
 
 ## الكلمات اللي بتضيفها
 
-**214 عنصراً عربياً** (الدوال: 188، الثوابت: 26).
+**200 عنصراً عربياً** (الدوال: 177، الثوابت: 23).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -84,17 +84,6 @@ pip install factory_boy
 | `مصنع_بويلدير_ستيب_بويلدير` | `factory.builder.StepBuilder` | دالة |
 | `مصنع_بويلدير_ستيب_بويلدير_بويلد` | `factory.builder.StepBuilder.build` | دالة |
 | `مصنع_بويلدير_ستيب_بويلدير_ريكورس` | `factory.builder.StepBuilder.recurse` | دالة |
-| `مصنع_دجانجو_باسورد` | `factory.django.Password` | دالة |
-| `مصنع_دجانجو_جلب_موديل` | `factory.django.get_model` | دالة |
-| `مصنع_دجانجو_دجانجو_خيارات` | `factory.django.DjangoOptions` | دالة |
-| `مصنع_دجانجو_دجانجو_خيارات_جلب_موديل_كلاس` | `factory.django.DjangoOptions.get_model_class` | دالة |
-| `مصنع_دجانجو_دجانجو_موديل_فاكتوري` | `factory.django.DjangoModelFactory` | دالة |
-| `مصنع_دجانجو_ملف_فيلد` | `factory.django.FileField` | دالة |
-| `مصنع_دجانجو_ملف_فيلد_يفالوات` | `factory.django.FileField.evaluate` | دالة |
-| `مصنع_دجانجو_موت_سيجنالس` | `factory.django.mute_signals` | دالة |
-| `مصنع_دجانجو_موت_سيجنالس_انسخ` | `factory.django.mute_signals.copy` | دالة |
-| `مصنع_دجانجو_موت_سيجنالس_وراب_ميثود` | `factory.django.mute_signals.wrap_method` | دالة |
-| `مصنع_دجانجو_يماج_فيلد` | `factory.django.ImageField` | دالة |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون` | `factory.declarations.BaseDeclaration` | دالة |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_ونرول_كونتيكست` | `factory.declarations.BaseDeclaration.unroll_context` | دالة |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_يفالوات` | `factory.declarations.BaseDeclaration.evaluate` | دالة |
@@ -221,9 +210,6 @@ pip install factory_boy
 | `مصنع_إنشاء_ستراتيجي` | `factory.CREATE_STRATEGY` | ثابت |
 | `مصنع_التشيمي_سيسيون_بيرسيستينك_FLUSH` | `factory.alchemy.SESSION_PERSISTENCE_FLUSH` | ثابت |
 | `مصنع_التشيمي_سيسيون_بيرسيستينك_كوميت` | `factory.alchemy.SESSION_PERSISTENCE_COMMIT` | ثابت |
-| `مصنع_دجانجو_افتراضي_DB_ALIAS` | `factory.django.DEFAULT_DB_ALIAS` | ثابت |
-| `مصنع_دجانجو_ملف_فيلد_افتراضي_فيلينام` | `factory.django.FileField.DEFAULT_FILENAME` | ثابت |
-| `مصنع_دجانجو_يماج_فيلد_افتراضي_فيلينام` | `factory.django.ImageField.DEFAULT_FILENAME` | ثابت |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_فاكتوري_بويلدير_PHASE` | `factory.declarations.BaseDeclaration.FACTORY_BUILDER_PHASE` | ثابت |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_كابتور_وفيريديس` | `factory.declarations.BaseDeclaration.CAPTURE_OVERRIDES` | ثابت |
 | `مصنع_ديكلاراتيونس_أساس_ديكلاراتيون_ونرول_كونتيكست_قبل_يفالواتيون` | `factory.declarations.BaseDeclaration.UNROLL_CONTEXT_BEFORE_EVALUATION` | ثابت |
